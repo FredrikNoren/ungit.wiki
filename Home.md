@@ -1,1 +1,7 @@
-Welcome to the Draper wiki!
+Todo
+* Submodules
+* Gerrit integration
+* Icons for push/reset/rebase/drop
+* Rebase and merge on ref drag drop
+* Delete branch
+* Switch branch with local changes (stash, checkout, pop)
