@@ -8,3 +8,4 @@
 * Sticky commitArea when long diff is shown
 * Line numbers in diff
 * 'ungit' command line tool to open a browser window with ungit with the current directory
+* Virtualized log (load more when you scroll to bottom)
