@@ -1,4 +1,4 @@
-Todo
+**Todo**
 * Submodules
 * Gerrit integration
 * Icons for push/reset/rebase/drop
