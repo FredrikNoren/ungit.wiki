@@ -7,3 +7,4 @@
 * Switch branch with local changes (stash, checkout, pop)
 * Sticky commitArea when long diff is shown
 * Line numbers in diff
+* 'ungit' command line tool to open a browser window with ungit with the current directory
