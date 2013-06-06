@@ -14,3 +14,4 @@
 * Show log "box" when hovering "non-HEAD" nodes
 * Package, add README and make easy to use for non-devs
 * Handle lost connection to server (show screen, try to reconnect...)
+* Commit message body input field (as opposed to just the title)
