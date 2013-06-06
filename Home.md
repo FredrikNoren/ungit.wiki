@@ -8,4 +8,6 @@
 * Sticky commitArea when long diff is shown
 * Line numbers in diff
 * 'ungit' command line tool to open a browser window with ungit with the current directory
-* Virtualized log (load more when you scroll to bottom)
+* Virtualized log/graph (load more when you scroll to bottom)
+* Create tag
+* Push newly created branch to remote
