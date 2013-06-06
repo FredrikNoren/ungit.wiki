@@ -11,3 +11,4 @@
 * Virtualized log/graph (load more when you scroll to bottom)
 * Create tag
 * Push newly created branch to remote
+* Show log "box" when hovering "non-HEAD" nodes
