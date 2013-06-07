@@ -6,7 +6,6 @@
 * Delete branch
 * Switch branch with local changes (stash, checkout, pop)
 * Sticky commitArea when long diff is shown
-* Line numbers in diff
 * 'ungit' command line tool to open a browser window with ungit with the current directory
 * Virtualized log/graph (load more when you scroll to bottom)
 * Create tag
@@ -15,3 +14,6 @@
 * Package, add README and make easy to use for non-devs
 * Handle lost connection to server (show screen, try to reconnect...)
 * Commit message body input field (as opposed to just the title)
+
+**Done**
+* Line numbers in diff
