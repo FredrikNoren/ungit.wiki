@@ -14,7 +14,7 @@
 * Package, add README and make easy to use for non-devs
 * Handle lost connection to server (show screen, try to reconnect...)
 * Commit message body input field (as opposed to just the title)
-* Home screen (when no path is selected)
 
 **Done**
+* Home screen (when no path is selected)
 * Line numbers in diff
