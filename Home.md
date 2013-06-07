@@ -16,5 +16,6 @@
 * Commit message body input field (as opposed to just the title)
 
 **Done**
+* Bugtracker integration (Bugsense)
 * Home screen (when no path is selected)
 * Line numbers in diff
