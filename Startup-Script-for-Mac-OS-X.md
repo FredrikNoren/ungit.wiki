@@ -6,7 +6,6 @@ Disclaimer
 -----------------------------
 This method isn't officially supported by the ungit developers.
 
-
 Installation
 -----------------------------
 0. Install ungit as described in README.md at root.
@@ -17,7 +16,7 @@ $ sudo ln -s `which node` /usr/bin
 $ sudo ln -s `which ungit` /usr/bin
 </code>
 
-2. Add the following new launchctl script to /Library/LaunchDaemons/com.fredriknoren.ungit.plist:
+2. Add the following new launchctl script to ~/Library/LaunchAgents/com.fredriknoren.ungit.plist (you may need to create this directory):
 
 <code>
 <?xml version="1.0" encoding="UTF-8"?>
@@ -30,6 +29,7 @@ $ sudo ln -s `which ungit` /usr/bin
     <key>ProgramArguments</key>
     <array>
         <string>/usr/bin/ungit</string>
+        <string>--cliconfigonly</string>
     </array>
 
     <key>StandardOutPath</key>
