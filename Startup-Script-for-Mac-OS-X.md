@@ -8,17 +8,18 @@ This method isn't officially supported by the ungit developers.
 
 Installation
 -----------------------------
-0. Install ungit as described in README.md at root.
+0. Install ungit as described in README.md at root 
 1. Make links to both node and ungit:
 
-<code>
+```sh
 $ sudo ln -s `which node` /usr/bin
+```
+```sh
 $ sudo ln -s `which ungit` /usr/bin
-</code>
-
+```
 2. Add the following new launchctl script to ~/Library/LaunchAgents/com.fredriknoren.ungit.plist (you may need to create this directory):
 
-<code>
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -45,12 +46,12 @@ $ sudo ln -s `which ungit` /usr/bin
 </dict>
 </plist>
 
-</code>
+```
 
 3. Start using launchctl:
-<code>
+```sh
 $ sudo launchctl load /Library/LaunchDaemons/com.fredriknoren.ungit.plist
-</code>
+```
 
 Debugging
 -----------------------------
