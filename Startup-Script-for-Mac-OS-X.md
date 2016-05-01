@@ -42,9 +42,14 @@ $ sudo ln -s `which ungit` /usr/bin
 </dict>
 </plist>
 ```
+ - Change file ownership
+```bash
+$ sudo chown root ~/Library/LaunchAgents/com.fredriknoren.ungit.plist
+```
+
  - Start using launchctl:
 ```bash
-$ sudo launchctl load ~/Library/LaunchDaemons/com.fredriknoren.ungit.plist
+$ sudo launchctl load ~/Library/LaunchAgents/com.fredriknoren.ungit.plist
 ```
 
 Debugging
