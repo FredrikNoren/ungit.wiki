@@ -120,6 +120,31 @@ Text Editor Integrations
 
 ![VSCode-Ungit screenshot](https://raw.githubusercontent.com/hirse/vscode-ungit/master/screenshots/ungit.gif)
 
+Using as a service
+----------
+Ungit can be run as a service on Linux systems. This way, the server can be started after boot automatically, and you don't have to run it in a separate terminal.
+
+Example systemd definition. Save in `/etc/systemd/system/ungit.service`.
+
+```
+[Unit]
+Description=ungit
+Documentation=https://www.npmjs.com/package/ungit
+
+[Service]
+Type=simple
+User=<your user>
+ExecStart=/home/<your user>/.nvm/versions/node/v16.19.1/bin/node /home/<your user>/.nvm/versions/node/v16.19.1/bin/ungit
+Restart=on-failure
+Environment=GIT_TRACE=1
+
+# 
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Start the service by executing `sudo systemctl start ungit.service`
 
 Developing
 ----------
